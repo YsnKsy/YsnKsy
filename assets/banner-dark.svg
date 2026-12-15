@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Yassine Kassy — Senior Software Engineer</title>
+<desc id="desc">Systems architecture and blockchain. Rust cores for React Native and WebAssembly; keys stay on the device, signing stays offline.</desc>
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#1B3047" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="glow" cx="72%" cy="45%" r="55%">
+    <stop offset="0" stop-color="#3DD9C1" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#3DD9C1" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="fade" x1="0" x2="1">
+    <stop offset="0" stop-color="#0F1A26" stop-opacity="1"/>
+    <stop offset=".45" stop-color="#0F1A26" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#0F1A26" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="name" x1="0" x2="1">
+    <stop offset="0" stop-color="#E8F1F5"/>
+    <stop offset=".6" stop-color="#E8F1F5"/>
+    <stop offset="1" stop-color="#3DD9C1"/>
+  </linearGradient>
+  <clipPath id="type"><rect x="72" y="262" height="40" width="0">
+    <animate attributeName="width" values="0;490;490;0" keyTimes="0;.35;.9;1" dur="8s" repeatCount="indefinite"/>
+  </rect></clipPath>
+</defs>
+<style>
+  .lbl{font:600 11px ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;fill:#8AA4B8;letter-spacing:.04em}
+  .hash{font:600 15px ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;fill:#E8F1F5}
+  .card{fill:#132536;stroke:#1B3047;stroke-width:1.5}
+  .bar{fill:#3DD9C1;opacity:.35}
+  .link{stroke:#8AA4B8;stroke-opacity:.45;stroke-width:2;fill:none;stroke-dasharray:4 6}
+  .pulse{stroke:#3DD9C1;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-dasharray:14 110;stroke-dashoffset:124;animation:run 2.4s linear infinite}
+  .blk{opacity:0;animation:pop .7s cubic-bezier(.2,.8,.2,1) forwards}
+  .led{fill:#3DD9C1;animation:blink 2s ease-in-out infinite}
+  .hello{font:600 15px ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;fill:#3DD9C1;letter-spacing:.08em}
+  .nm{font:800 64px -apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:url(#name);letter-spacing:-.02em}
+  .sub{font:500 21px -apple-system,'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#8AA4B8}
+  .role{font:500 16px ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;fill:#E8F1F5;opacity:0;animation:cycle 12s infinite}
+  .prompt{font:600 16px ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;fill:#3DD9C1}
+  .cmd{font:500 16px ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;fill:#8AA4B8}
+  .cur{fill:#3DD9C1;opacity:.8;animation:blink 1s steps(1) infinite}
+  .corner{fill:none;stroke:#3DD9C1;stroke-width:3;stroke-linecap:square}
+  @keyframes run{to{stroke-dashoffset:0}}
+  @keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+  @keyframes cycle{0%{opacity:0}3%,30%{opacity:1}33%,100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.blk,.role:first-of-type{opacity:1}}
+</style>
+<rect width="1200" height="360" rx="18" fill="#0F1A26"/>
+<rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+<rect width="1200" height="360" rx="18" fill="url(#glow)"/>
+<path d="M930 121 H986" class="link"/>
+<path d="M930 121 H986" class="pulse" style="animation-delay:0s"/>
+<path d="M1066 158 V204" class="link"/>
+<path d="M1066 158 V204" class="pulse" style="animation-delay:0.8s"/>
+<path d="M986 241 H930" class="link"/>
+<path d="M986 241 H930" class="pulse" style="animation-delay:1.6s"/>
+<g class="blk" style="animation-delay:0.3s">
+  <rect x="770" y="84" width="160" height="74" rx="10" class="card"/>
+  <rect x="770" y="84" width="4" height="74" rx="2" fill="#3DD9C1"/>
+  <text x="786" y="108" class="lbl">block #18204311</text>
+  <text x="786" y="130" class="hash">0x3f9a…c1e7</text>
+  <rect x="786" y="140" width="60" height="5" rx="2.5" class="bar"/>
+  <circle cx="912" cy="104" r="4" class="led" style="animation-delay:0s"/>
+</g>
+<g class="blk" style="animation-delay:0.6499999999999999s">
+  <rect x="986" y="84" width="160" height="74" rx="10" class="card"/>
+  <rect x="986" y="84" width="4" height="74" rx="2" fill="#7C9CFF"/>
+  <text x="1002" y="108" class="lbl">block #18204312</text>
+  <text x="1002" y="130" class="hash">0xa41d…07b2</text>
+  <rect x="1002" y="140" width="83" height="5" rx="2.5" class="bar"/>
+  <circle cx="1128" cy="104" r="4" class="led" style="animation-delay:0.5s"/>
+</g>
+<g class="blk" style="animation-delay:1s">
+  <rect x="986" y="204" width="160" height="74" rx="10" class="card"/>
+  <rect x="986" y="204" width="4" height="74" rx="2" fill="#3DD9C1"/>
+  <text x="1002" y="228" class="lbl">block #18204313</text>
+  <text x="1002" y="250" class="hash">0x9be0…5f3c</text>
+  <rect x="1002" y="260" width="106" height="5" rx="2.5" class="bar"/>
+  <circle cx="1128" cy="224" r="4" class="led" style="animation-delay:1s"/>
+</g>
+<g class="blk" style="animation-delay:1.3499999999999999s">
+  <rect x="770" y="204" width="160" height="74" rx="10" class="card"/>
+  <rect x="770" y="204" width="4" height="74" rx="2" fill="#7C9CFF"/>
+  <text x="786" y="228" class="lbl">block #18204314</text>
+  <text x="786" y="250" class="hash">0x07c2…e9d4</text>
+  <rect x="786" y="260" width="79" height="5" rx="2.5" class="bar"/>
+  <circle cx="912" cy="224" r="4" class="led" style="animation-delay:1.5s"/>
+</g>
+<rect width="700" height="360" fill="url(#fade)"/>
+<path class="corner" d="M24 54V24h30M1146 24h30v30M1176 306v30h-30M54 336H24v-30"/>
+<text x="72" y="96" class="hello">&gt; HELLO, WORLD — I'M</text>
+<text x="68" y="160" class="nm">Yassine Kassy</text>
+<text x="72" y="196" class="sub">Senior Software Engineer · Systems Architecture &amp; Blockchain</text>
+<text x="72" y="236" class="role" style="animation-delay:0s">Rust cores · React Native over JSI · WebAssembly</text>
+<text x="72" y="236" class="role" style="animation-delay:4s">Bitcoin · EVM · Solana · Cosmos · Stellar · Tron</text>
+<text x="72" y="236" class="role" style="animation-delay:8s">Keys stay on the device. Signing stays offline.</text>
+<g clip-path="url(#type)">
+  <text x="72" y="288" class="prompt">$</text>
+  <text x="92" y="288" class="cmd">cargo build --release --target aarch64-apple-ios</text>
+</g>
+<rect x="72" y="275" width="9" height="17" class="cur">
+  <animate attributeName="x" values="72;564;564;72" keyTimes="0;.35;.9;1" dur="8s" repeatCount="indefinite"/>
+</rect>
+</svg>
