@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://ysnksy.github.io/react-native-wallet-core/"><img alt="Docs" src="https://img.shields.io/badge/docs-ysnksy.github.io-3DD9C1?style=for-the-badge&labelColor=0F1A26&logo=readthedocs&logoColor=3DD9C1"></a>
+  <a href="https://www.linkedin.com/in/yassinekassy/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-yassinekassy-3DD9C1?style=for-the-badge&labelColor=0F1A26&logo=linkedin&logoColor=3DD9C1"></a>
   <img alt="Location" src="https://img.shields.io/badge/based_in-Canada-3DD9C1?style=for-the-badge&labelColor=0F1A26&logo=googlemaps&logoColor=3DD9C1">
   <img alt="Open to opportunities" src="https://img.shields.io/badge/open_to-opportunities-3DD9C1?style=for-the-badge&labelColor=0F1A26&logo=handshake&logoColor=3DD9C1">
 </p>
