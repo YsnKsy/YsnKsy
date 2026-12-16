@@ -77,6 +77,21 @@ Converts Moroccan Dirham to its subunits (centime, rial) and back, in TypeScript
 | **Web3** | EVM (viem, ethers) · Solana · Bitcoin & UTXO chains · Cosmos SDK · Stellar · go-ethereum |
 | **Quality** | property tests · `cargo-fuzz` · cross-implementation tests · supply-chain CI |
 
+## 🧭 Path
+
+Shipping software since 2011, from VoIP servers in Montréal to banking frontends in Québec.
+
+| When | Where | Role |
+|---|---|---|
+| 2021 → now | **Desjardins** · Lévis, QC | Senior Frontend Developer (JS · TS) |
+| 2020 – 2021 | Self-employed | Full Stack Developer |
+| 2018 – 2020 | **JDC SA** · Marrakech | JavaScript Developer |
+| 2018 | **BeMore Consulting** · Agadir | Lead Software Developer |
+| 2013 – 2017 | Self-employed | Full Stack Developer |
+| 2011 – 2013 | **D2Technologie** · Montréal area | Programmer Analyst · VoIP/ToIP admin (Asterisk) |
+
+<sub>🎓 A.E.C. Programmer Analyst & Database Administrator, Montreal College of Management and Technology · Computer Science Technology, LaSalle College · 📜 React Native & ReactJS certified</sub>
+
 ## 🐍 Contributions
 
 <picture>
