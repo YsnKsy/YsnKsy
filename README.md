@@ -39,6 +39,8 @@ I build the layer under wallets and apps: cryptography in **Rust**, exposed to *
 
 ### [react-native-wallet-core](https://ysnksy.github.io/react-native-wallet-core/)
 
+<sub>📖 Docs online · source going public soon</sub>
+
 Non-custodial multi-chain wallet core for React Native: **keys in Rust, signing offline**.
 
 - Bitcoin, Litecoin, Dogecoin, Dash, DigiByte, Ravencoin, EVM, Solana, Tron, Cosmos SDK, Stellar
@@ -90,7 +92,7 @@ Shipping software since 2011, from VoIP servers in Montréal to banking frontend
 | 2013 – 2017 | Self-employed | Full Stack Developer |
 | 2011 – 2013 | **D2Technologie** · Montréal area | Programmer Analyst · VoIP/ToIP admin (Asterisk) |
 
-<sub>🎓 A.E.C. Programmer Analyst & Database Administrator, Montreal College of Management and Technology · Computer Science Technology, LaSalle College · 📜 React Native & ReactJS certified</sub>
+<sub>🎓 A.E.C. Programmer Analyst & Database Administrator, Montreal College of Management and Technology · Computer Science Technology, LaSalle College · 📜 React Native & ReactJS certified (Pentalog HR)</sub>
 
 ## 🐍 Contributions
 
